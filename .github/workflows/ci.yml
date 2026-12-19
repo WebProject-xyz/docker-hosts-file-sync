@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   ci:
-    uses: "WebProject-xyz/.github/.github/workflows/ci.yml@f205071ae8d915a174281783e1c3f9d8f71421dd" # main
+    uses: "WebProject-xyz/.github/.github/workflows/ci.yml@3d049bb2d95f41fdb01c821eb2f50d687df9ead7" # main
     secrets: inherit
     with:
       php-version: "8.5"
